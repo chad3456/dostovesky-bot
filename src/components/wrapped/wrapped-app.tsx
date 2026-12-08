@@ -110,7 +110,7 @@ export function WrappedApp() {
           <Link href="/" className="text-sm font-semibold text-white/70 hover:text-white">
             ← Library
           </Link>
-          <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/70">Unofficial · runs in your browser</span>
+          <span className="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-200 ring-1 ring-emerald-300/30">Free · no sign-up</span>
         </header>
 
         <section className="pt-14 sm:pt-20">
@@ -122,13 +122,19 @@ export function WrappedApp() {
             Hours together, streaks, your peak hour, projects, tools, models and your Claude personality — as a
             tap-through story with posters to share.
           </p>
-          <p className="wr-in mt-4 flex items-start gap-2 text-sm text-emerald-300" style={{ animationDelay: "0.3s" }}>
-            <span aria-hidden>🔒</span>
-            <span>
-              Your files never leave this browser. Nothing is uploaded — this page reads them on your device and builds
-              the story right here.
-            </span>
-          </p>
+          <ul className="wr-in mt-5 space-y-1.5 text-sm text-emerald-300" style={{ animationDelay: "0.3s" }}>
+            <li className="flex items-start gap-2">
+              <span aria-hidden>✓</span>
+              <span>Free for everyone — no account, no API key, no payment, ever.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span aria-hidden>🔒</span>
+              <span>
+                Your files never leave this browser. Nothing is uploaded — this page reads them on your device and
+                builds the story right here.
+              </span>
+            </li>
+          </ul>
         </section>
 
         {error && (
@@ -273,7 +279,7 @@ export function WrappedApp() {
           <p>
             API value uses Anthropic&apos;s list prices as of November 2026 — an equivalent for perspective, not a bill.
           </p>
-          <p>An unofficial fan project. Not affiliated with or endorsed by Anthropic.</p>
+          <p>Free and open to everyone. An unofficial fan project, not affiliated with or endorsed by Anthropic.</p>
         </footer>
       </div>
 

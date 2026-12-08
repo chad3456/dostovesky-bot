@@ -177,7 +177,7 @@ export async function drawStoryPoster(d: WrappedData, siteLabel: string): Promis
 
   ctx.font = font(500, 30);
   ctx.globalAlpha = 0.7;
-  ctx.fillText(`Make yours · ${siteLabel}`, pad, H - 110);
+  ctx.fillText(`Make yours free · ${siteLabel}`, pad, H - 110);
   ctx.font = font(400, 24);
   ctx.globalAlpha = 0.5;
   ctx.fillText("Unofficial fan project · not affiliated with Anthropic", pad, H - 66);
@@ -241,7 +241,7 @@ export async function drawPersonalityCard(d: WrappedData, siteLabel: string): Pr
 
   ctx.font = font(500, 28);
   ctx.globalAlpha = 0.7;
-  ctx.fillText(`Make yours · ${siteLabel}`, pad, H - 80);
+  ctx.fillText(`Make yours free · ${siteLabel}`, pad, H - 80);
   ctx.globalAlpha = 1;
   return c;
 }
