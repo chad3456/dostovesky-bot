@@ -142,6 +142,13 @@ export function PublicLibrary() {
               ✦ Claude Wrapped
             </Link>
             <Link
+              href="/besharam"
+              className="rounded-full border border-parchment-border px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-parchment-light"
+              title="Besharam: the desi party card game"
+            >
+              🃏 Besharam
+            </Link>
+            <Link
               href="/notes"
               className="rounded-full border border-parchment-border px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-parchment-light"
               title="Browse all your highlights and notes"

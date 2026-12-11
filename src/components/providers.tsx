@@ -7,9 +7,10 @@ import type { ReactNode } from "react";
 /**
  * Pages that never need a signed-in session. They skip SessionProvider so a
  * visit makes no request to the auth API (no serverless call, no database
- * lookup): Claude Wrapped is a static page that runs entirely in the browser.
+ * lookup): Claude Wrapped runs entirely in the browser, and Besharam uses its
+ * own anonymous player tokens.
  */
-const SESSIONLESS = ["/wrapped"];
+const SESSIONLESS = ["/wrapped", "/besharam"];
 
 export function Providers({ children }: { children: ReactNode }) {
   const pathname = usePathname() ?? "";

@@ -213,3 +213,53 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .wr-in, .wr-bar, .wr-fill { animation: none; }
 }
+
+/* ─── Besharam: desi truck-art party game ─────────────────────────────── */
+.bs-root {
+  --bs-cream: #fff3d6;
+  --bs-paper: #fffaf0;
+  --bs-ink: #22113a;
+  --bs-magenta: #d81b72;
+  --bs-marigold: #f7a600;
+  --bs-teal: #0d8a8c;
+  --bs-green: #2f9e44;
+  --bs-pink: #ff6fae;
+  background-color: var(--bs-cream);
+  background-image: radial-gradient(rgba(247, 166, 0, 0.22) 1.6px, transparent 2px);
+  background-size: 22px 22px;
+  color: var(--bs-ink);
+  font-family: "Baloo 2", system-ui, sans-serif;
+  color-scheme: light;
+}
+.bs-display { font-family: "Rozha One", Georgia, serif; font-weight: 400; }
+.bs-stripes {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--bs-magenta) 0 9px,
+    var(--bs-marigold) 9px 18px,
+    var(--bs-teal) 18px 27px,
+    var(--bs-cream) 27px 36px
+  );
+}
+.bs-prompt {
+  background:
+    radial-gradient(circle at 12px 12px, var(--bs-marigold) 3px, transparent 3.5px) 0 0 / 24px 24px,
+    var(--bs-magenta);
+  background-blend-mode: normal;
+  box-shadow: inset 0 0 0 4px var(--bs-magenta), inset 0 0 0 7px var(--bs-marigold), 6px 6px 0 var(--bs-ink);
+}
+.bs-prompt-inner { background: var(--bs-magenta); }
+.bs-card { background: var(--bs-paper); box-shadow: 4px 4px 0 var(--bs-ink); }
+.bs-btn { box-shadow: 3px 3px 0 var(--bs-ink); transition: transform 0.12s, box-shadow 0.12s; }
+.bs-btn:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--bs-ink); }
+.bs-btn:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--bs-ink); }
+.bs-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+@keyframes bs-deal { from { opacity: 0; transform: translateY(18px) rotate(-3deg) scale(0.96); } to { opacity: 1; transform: none; } }
+.bs-deal { animation: bs-deal 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+@keyframes bs-stamp { 0% { opacity: 0; transform: scale(2.2) rotate(-14deg); } 60% { opacity: 1; transform: scale(0.92) rotate(-8deg); } 100% { transform: scale(1) rotate(-8deg); } }
+.bs-stamp { animation: bs-stamp 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+@keyframes bs-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.bs-bob { animation: bs-bob 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .bs-deal, .bs-stamp, .bs-bob { animation: none; }
+}

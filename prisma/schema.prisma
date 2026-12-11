@@ -206,3 +206,25 @@ model Presence {
 
   @@index([lastSeen])
 }
+
+// ─── Besharam: the desi fill-in-the-blank party game ───
+// One row per room. The whole game lives in `state` (JSON written by
+// src/lib/besharam/game.ts); `version` gives optimistic locking so two players
+// acting at once can't overwrite each other. phase/playerCount are copies kept
+// for listing public rooms without parsing every state.
+model CardRoom {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  name        String
+  isPublic    Boolean  @default(true)
+  phase       String   @default("lobby")
+  playerCount Int      @default(0)
+  humanCount  Int      @default(0)
+  state       String   @db.Text
+  version     Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([isPublic, updatedAt])
+  @@index([updatedAt])
+}
